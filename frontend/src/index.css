@@ -1,0 +1,143 @@
+
+/* Dark Theme - Default */
+
+:root {
+  --background: #0b1120;
+  --header: #101827;
+  --panel: #111b2b;
+  --inner-panel: #0e1725;
+
+  --text: #f1f5f9;
+  --muted: #94a3b8;
+  --subtle: #8493a8;
+  --border: #253247;
+
+  --upload-bg: #0c1523;
+  --upload-border: #405168;
+  --upload-hover: #101f2c;
+
+  --secondary-bg: #1e293b;
+  --secondary-border: #475569;
+  --secondary-hover: #334155;
+
+  --accent-soft: #123333;
+  --accent-text: #5eead4;
+  --accent-border: #235451;
+  --accent-hover: #194442;
+
+  --danger-bg: #351c28;
+  --danger-text: #fca5a5;
+  --danger-border: #713443;
+  --danger-hover: #542332;
+
+  --progress-bg: #263449;
+  --placeholder: #0a111d;
+  --scrollbar: #334155;
+
+  --crowd-low: #4ade80;
+  --crowd-medium: #facc15;
+  --crowd-high: #f87171;
+
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: var(--text);
+  background: var(--background);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color-scheme: dark;
+}
+
+/* Light Theme */
+
+:root[data-theme='light'] {
+  --background: #f4f6f8;
+  --header: #ffffff;
+  --panel: #ffffff;
+  --inner-panel: #f8fafc;
+
+  --text: #1e293b;
+  --muted: #475569;
+  --subtle: #64748b;
+  --border: #dce2e9;
+
+  --upload-bg: #f8fafc;
+  --upload-border: #b5c1ce;
+  --upload-hover: #f0fdfa;
+
+  --secondary-bg: #ffffff;
+  --secondary-border: #cbd5e1;
+  --secondary-hover: #e9eef3;
+
+  --accent-soft: #e6f5f2;
+  --accent-text: #0f766e;
+  --accent-border: #b2ddd6;
+  --accent-hover: #d1ede7;
+
+  --danger-bg: #fff1f2;
+  --danger-text: #be123c;
+  --danger-border: #fecdd3;
+  --danger-hover: #ffe4e6;
+
+  --progress-bg: #e2e8f0;
+  --placeholder: #edf1f5;
+  --scrollbar: #b6c2d0;
+
+  --crowd-low: #15803d;
+  --crowd-medium: #a16207;
+  --crowd-high: #dc2626;
+
+  color-scheme: light;
+}
+
+/* Global Reset */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--text);
+}
+
+button,
+input {
+  font-family: inherit;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #0d9488;
+  outline-offset: 3px;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+::selection {
+  background: #14b8a6;
+  color: #042f2e;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar);
+  border-radius: 4px;
+}

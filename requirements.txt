@@ -1,0 +1,31 @@
+
+# Deep learning and computer vision
+torch
+torchvision
+ultralytics==8.4.236
+opencv-python==5.1.0.95
+lap==0.5.14
+
+# Data processing and visualization
+numpy
+pandas
+matplotlib
+Pillow
+tqdm
+PyYAML
+
+# Model training and evaluation
+transformers
+torchmetrics
+pycocotools
+yt-dlp
+
+# Notebook annotation tools
+Flask
+Werkzeug
+
+# Web application backend
+fastapi==0.168.0
+uvicorn==0.56.0
+python-multipart==0.0.34
+imageio-ffmpeg==0.8.2
